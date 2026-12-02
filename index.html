@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ĐÁ WEB — Thiết Kế Website & Web App Tốc Độ Cao Cho Chủ Quán</title>
+  <meta name="description" content="Thiết kế Website & Web App thương mại tải dưới 1.5 giây, vận hành 0 đồng cho quán cà phê, trà sữa, tiệm hoa, spa và cửa hàng địa phương. Xem kho dự án demo thực tế.">
+  <meta name="theme-color" content="#FAF9F6">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='system-ui,sans-serif' font-size='34' font-weight='800'%3E%C4%90%3C/text%3E%3Ccircle cx='51' cy='15' r='5' fill='%23EA580C'/%3E%3C/svg%3E">
+
+  <!-- Open Graph & Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="ĐÁ WEB">
+  <meta property="og:title" content="ĐÁ WEB — Thiết Kế Website &amp; Web App Tốc Độ Cao Cho Chủ Quán">
+  <meta property="og:description" content="Website bán hàng tải dưới 1.5 giây, vận hành 0 đồng cho quán cà phê, trà sữa, tiệm hoa, spa và cửa hàng địa phương. Xem kho dự án demo thực tế.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ĐÁ WEB — Thiết Kế Website &amp; Web App Tốc Độ Cao Cho Chủ Quán">
+  <meta name="twitter:description" content="Website bán hàng tải dưới 1.5 giây, vận hành 0 đồng cho quán cà phê, trà sữa, tiệm hoa, spa và cửa hàng địa phương.">
+
+  <!-- Fonts: tối ưu tải nhanh với preconnect & display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Chuyển đến nội dung chính</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ ĐÁ WEB">
+        <span class="brand-mark" aria-hidden="true">Đ</span>
+        <span class="brand-text">
+          <strong data-bind="brandName">ĐÁ WEB</strong>
+          <small>Web cho chủ quán &amp; shop</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#ve-toi">Về tôi</a>
+        <a href="#goi-dich-vu">Gói dịch vụ</a>
+        <a href="#du-an-demo">Kho Demo</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+
+      <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-cta" data-zalo-link>
+        Nhắn Zalo
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Thiết kế thực chiến · Vận hành 0 đồng</p>
+          <h1>Website bán hàng <span class="text-accent">tải dưới 1.5 giây</span> cho quán &amp; shop địa phương.</h1>
+          <p class="hero-lead">
+            Không rườm rà, không tốn phí duy trì hàng tháng. Khách vào là thấy thực đơn, đặt món trong 3 chạm hoặc nhắn thẳng qua Zalo — bạn tự cập nhật giá và món mới ngay trên điện thoại.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#du-an-demo" class="btn btn-primary">Xem kho dự án Demo</a>
+            <a href="#goi-dich-vu" class="btn btn-secondary">So sánh gói LITE &amp; PRO</a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>&lt; 1.5s</dt>
+              <dd>Tốc độ mở trên 4G</dd>
+            </div>
+            <div>
+              <dt>0đ / tháng</dt>
+              <dd>Hosting &amp; Dữ liệu miễn phí</dd>
+            </div>
+            <div>
+              <dt>1 – 3 ngày</dt>
+              <dd>Bàn giao chạy thật</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="Cam kết triển khai">
+          <div class="hero-card-header">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Đang nhận lịch làm web tháng này</span>
+          </div>
+          <h2 class="hero-card-title">Dành riêng cho mô hình kinh doanh thực tế</h2>
+          <ul class="check-list">
+            <li>Quán cà phê, trà sữa cần menu online &amp; đặt món tại bàn</li>
+            <li>Tiệm hoa, tiệm bánh cần kho mẫu rõ giá &amp; chốt đơn Zalo</li>
+            <li>Spa, nail, salon cần giới thiệu dịch vụ &amp; form đặt lịch</li>
+            <li>Shop địa phương muốn thay link bio sơ sài bằng web chuyên nghiệp</li>
+          </ul>
+          <div class="hero-card-footer">
+            <div>
+              <small>Tư vấn trực tiếp qua Zalo</small>
+              <strong data-bind="phoneDisplay">0838 939 524</strong>
+            </div>
+            <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-zalo-link>
+              Hỏi báo giá
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT / FOUNDER SECTION -->
+    <section class="section section-muted" id="ve-toi">
+      <div class="container about-grid">
+        <div class="about-profile">
+          <div class="avatar-frame">
+            <!-- TODO: THAY LINK ẢNH CHÂN DUNG CỦA BẠN TẠI ĐÂY (hoặc trong SITE_CONFIG ở script.js) -->
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+              alt="Founder ĐÁ WEB"
+              loading="lazy"
+              decoding="async"
+              width="400"
+              height="400"
+              data-bind-src="founderAvatar"
+            >
+          </div>
+          <div class="about-meta">
+            <strong data-bind="founderName">Nguyễn Văn A</strong>
+            <span data-bind="founderRole">Founder ĐÁ WEB · Web Developer &amp; UI/UX</span>
+            <p class="about-location" data-bind="location">Phục vụ toàn quốc · Làm việc trực tiếp 1-1</p>
+          </div>
+        </div>
+
+        <div class="about-story">
+          <p class="eyebrow">Về tôi &amp; ĐÁ WEB</p>
+          <h2>Làm web gọn như một công cụ bán hàng, không phải để trưng cho đẹp.</h2>
+          <p>
+            Tôi xây dựng <strong>ĐÁ WEB</strong> vì thấy rất nhiều chủ quán cà phê, tiệm hoa, spa bỏ tiền làm website nhưng tải chậm, khó sửa giá trên điện thoại và mỗi năm lại tốn thêm vài triệu phí gia hạn.
+          </p>
+          <p>
+            Cách tôi làm ngược lại: viết mã nguồn thuần siêu nhẹ (HTML/CSS/JS), gắn dữ liệu lên Google Sheets hoặc Firebase miễn phí, tối ưu từng nút bấm cho ngón cái trên điện thoại để khách mở link là đặt hàng ngay.
+          </p>
+
+          <div class="process-steps">
+            <div class="step-item">
+              <span class="step-num">01</span>
+              <div>
+                <h3>Chốt mẫu &amp; thông tin</h3>
+                <p>Chọn mẫu demo có sẵn hoặc lên phong cách riêng phù hợp quán của bạn.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">02</span>
+              <div>
+                <h3>Dựng web &amp; gắn dữ liệu</h3>
+                <p>Lên bản chạy thử để bạn bấm test trực tiếp trên điện thoại của mình.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">03</span>
+              <div>
+                <h3>Bàn giao &amp; hướng dẫn</h3>
+                <p>Bàn giao toàn bộ link web, file quản lý món và hướng dẫn tự sửa trong 5 phút.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE PACKAGES (LITE vs PRO) -->
+    <section class="section" id="goi-dich-vu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Gói dịch vụ minh bạch</p>
+          <h2>Hai lựa chọn rõ ràng theo quy mô quán</h2>
+          <p class="section-desc">Không phí ẩn, không ràng buộc duy trì hàng tháng. Bạn có thể bắt đầu từ gói LITE và nâng cấp lên PRO bất cứ lúc nào.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- GÓI LITE -->
+          <article class="pricing-card">
+            <div class="pricing-top">
+              <span class="pill">Gọn nhẹ · Ra nhanh</span>
+              <h3>Gói LITE</h3>
+              <p class="pricing-sub">Landing Page giới thiệu + Menu đọc trực tiếp từ Google Sheets.</p>
+              <div class="price-tag">
+                <strong data-bind="litePrice">1.500.000đ</strong>
+                <span>/ trọn gói 1 lần</span>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li>Giao diện Mobile-first tải dưới 1.5 giây</li>
+              <li>Tự thêm/sửa/ẩn món trực tiếp trên Google Sheets</li>
+              <li>Lọc danh mục sản phẩm &amp; tìm kiếm nhanh</li>
+              <li>Nhãn nổi bật: Bán chạy, Món mới, Hết hàng</li>
+              <li>Nút Zalo / Gọi điện nổi + Form nhận liên hệ</li>
+              <li>Bàn giao nhanh trong 1 – 2 ngày</li>
+            </ul>
+
+            <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block" data-zalo-link>
+              Chọn tư vấn Gói LITE
+            </a>
+          </article>
+
+          <!-- GÓI PRO -->
+          <article class="pricing-card pricing-card-featured">
+            <div class="pricing-top">
+              <span class="pill pill-accent">Khuyên dùng · Vận hành thực tế</span>
+              <h3>Gói PRO</h3>
+              <p class="pricing-sub">Web App 2 góc nhìn (Khách hàng &amp; Chủ quán) đồng bộ thời gian thực.</p>
+              <div class="price-tag">
+                <strong data-bind="proPrice">3.500.000đ</strong>
+                <span>/ trọn gói 1 lần</span>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Giao diện như App điện thoại:</strong> Thanh Bottom Taskbar 4 tab mượt mà</li>
+              <li><strong>Giỏ hàng 3 chạm:</strong> Khách đặt món trực tiếp không cần tải app</li>
+              <li><strong>Tích điểm bằng SĐT:</strong> Thanh tiến trình giữ chân khách quay lại</li>
+              <li><strong>Trang Admin riêng cho chủ quán:</strong> Đăng nhập bảo mật, thêm/sửa/xóa món</li>
+              <li><strong>Chuông báo đơn Real-time:</strong> Khách đặt là máy chủ quán nổ "Ting ting" ngay</li>
+              <li>Bàn giao hoàn thiện trong 2 – 4 ngày</li>
+            </ul>
+
+            <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" data-zalo-link>
+              Chọn tư vấn Gói PRO
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO PORTFOLIO (GOOGLE SHEETS POWERED) -->
+    <section class="section section-muted" id="du-an-demo">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">Kho dự án Demo thực tế</p>
+            <h2>Trải nghiệm thử trước khi đặt làm</h2>
+            <p class="section-desc">Bấm <strong>Xem Demo</strong> để mở trực tiếp trên điện thoại của bạn. Ưng mẫu nào, bấm <strong>Đặt làm mẫu này</strong> để tùy biến theo màu sắc quán của bạn.</p>
+          </div>
+          <div class="search-wrap">
+            <label for="demo-search" class="sr-only">Tìm kiếm mẫu dự án demo</label>
+            <input
+              type="search"
+              id="demo-search"
+              class="search-input"
+              placeholder="Tìm mẫu (vd: cà phê, spa, trà sữa...)"
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <!-- Thanh lọc danh mục (phanLoai) -->
+        <div class="filter-bar" id="category-filters" role="tablist" aria-label="Lọc dự án theo ngành hàng">
+          <button type="button" class="filter-btn is-active" data-category="all" role="tab" aria-selected="true" aria-controls="menu-list">Tất cả</button>
+        </div>
+
+        <!-- Trạng thái nguồn dữ liệu / thông báo nhẹ -->
+        <p class="catalog-meta" id="catalog-count" aria-live="polite"></p>
+
+        <!-- Lưới thẻ dự án Demo (giữ đúng id="menu-list" theo chuẩn ĐÁ WEB) -->
+        <div class="demo-grid" id="menu-list" aria-live="polite">
+          <!-- Skeleton loading ban đầu -->
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+        </div>
+
+        <!-- Trạng thái rỗng khi tìm không thấy -->
+        <div class="empty-state" id="empty-state" hidden>
+          <p>Chưa tìm thấy mẫu demo khớp với từ khóa của bạn.</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="reset-filter-btn">Xem tất cả mẫu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="section" id="lien-he">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Bắt đầu dự án của bạn</p>
+          <h2>Để lại thông tin, tôi gửi bản tư vấn trong 15 phút.</h2>
+          <p>
+            Bạn chưa rõ nên chọn gói LITE hay PRO, hoặc cần xem thêm mẫu riêng cho ngành hàng của mình? Cứ nhắn Zalo hoặc điền nhanh form bên cạnh — tư vấn hoàn toàn miễn phí.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <span>Zalo / Hotline</span>
+              <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" data-zalo-link data-bind="phoneDisplay">0838 939 524</a>
+            </li>
+            <li>
+              <span>Email</span>
+              <a href="mailto:tnn.thach297@gmail.com" data-bind="email" data-bind-href="emailHref">tnn.thach297@gmail.com</a>
+            </li>
+            <li>
+              <span>Giờ làm việc</span>
+              <strong data-bind="workingHours">08:00 – 21:00 (Thứ 2 – Chủ nhật)</strong>
+            </li>
+          </ul>
+        </div>
+
+        <!-- TODO: DÁN LINK FORMSPREE THẬT VÀO THUỘC TÍNH action BÊN DƯỚI (vd: https://formspree.io/f/xxxxxxxx) -->
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://formspree.io/f/xkjrjkpd"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="customer-name">Tên của bạn / Tên quán *</label>
+            <input type="text" id="customer-name" name="name" required aria-required="true" autocomplete="name" placeholder="Ví dụ: Anh Minh - Quán Cà Phê Sân Vườn">
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone">Số điện thoại / Zalo *</label>
+            <input type="tel" id="customer-phone" name="phone" required aria-required="true" autocomplete="tel" inputmode="tel" placeholder="Ví dụ: 0912 345 678">
+          </div>
+
+          <div class="form-group">
+            <label for="customer-package">Gói bạn đang quan tâm</label>
+            <select id="customer-package" name="package">
+              <option value="Gói LITE (Landing Page + Google Sheets)">Gói LITE (Landing Page + Google Sheets)</option>
+              <option value="Gói PRO (Web App + Admin + Chuông báo đơn)">Gói PRO (Web App + Admin + Chuông báo đơn)</option>
+              <option value="Cần tư vấn thêm">Chưa rõ, cần tư vấn thêm</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-note">Ngành hàng / Mẫu demo bạn thích</label>
+            <textarea id="customer-note" name="message" rows="3" placeholder="Ví dụ: Tôi muốn làm web giống mẫu Cà phê rang xay, có tích điểm cho khách..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Gửi yêu cầu tư vấn</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-bind="brandName">ĐÁ WEB</strong>
+        <p>Thiết kế Website &amp; Web App tốc độ cao, tối ưu chuyển đổi cho cửa hàng địa phương.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#ve-toi">Về tôi</a>
+        <a href="#goi-dich-vu">Gói dịch vụ</a>
+        <a href="#du-an-demo">Kho Demo</a>
+        <a href="#lien-he">Liên hệ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NÚT ZALO NỔI (FLOATING BUTTON) -->
+  <a
+    href="https://zalo.me/0838939524"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-zalo"
+    aria-label="Nhắn tin tư vấn qua Zalo"
+    data-zalo-link
+  >
+    <span class="zalo-badge" aria-hidden="true">Zalo</span>
+    <span class="zalo-label">Tư vấn ngay</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
